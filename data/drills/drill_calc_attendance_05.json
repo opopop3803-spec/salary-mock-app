@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_calc_attendance_05",
+    "family_id": "calc_attendance",
+    "variant_no": 5,
+    "version": "1.0.0",
+    "title": "勤怠・割増賃金 #5",
+    "description": "総復習",
+    "questions": [
+        {
+            "question_id": "A-01",
+            "display_no": 1,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "労働基準法上、1日の法定労働時間の上限として正しいものはどれか。",
+            "choices": [
+                "6時間",
+                "7時間30分",
+                "8時間",
+                "10時間"
+            ],
+            "answer": 3,
+            "explanation": "労基法第32条により、1日の法定労働時間は8時間。"
+        },
+        {
+            "question_id": "A-06",
+            "display_no": 2,
+            "unit": "01_勤怠項目の計算",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "振替休日と代休の違いについて正しいものはどれか。",
+            "choices": [
+                "振替休日も代休も割増賃金の支払いが必要",
+                "振替休日は事前の振替で休日労働にならないが、代休は休日労働の割増賃金が必要",
+                "代休は事前に設定するもので、振替休日は事後に設定する",
+                "どちらも労働基準法で義務づけられた制度である"
+            ],
+            "answer": 2,
+            "explanation": "振替休日は事前に休日を他の日と交換→休日労働にならず割増不要。代休は事後に休みを与える→休日労働の割増が必要。"
+        },
+        {
+            "question_id": "B-01",
+            "display_no": 3,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "月60時間を超える法定時間外労働に対する割増賃金率として正しいものはどれか。",
+            "choices": [
+                "25%以上",
+                "35%以上",
+                "50%以上",
+                "60%以上"
+            ],
+            "answer": 3,
+            "explanation": "月60時間超の法定時間外労働の割増率は50%以上。60時間以内は25%以上。"
+        },
+        {
+            "question_id": "B-02",
+            "display_no": 4,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": "役職手当は除外不可",
+            "difficulty": "standard",
+            "question": "労働基準法施行規則に規定される割増賃金の基礎賃金から除外できる手当に該当しないものはどれか。",
+            "choices": [
+                "家族手当",
+                "住宅手当",
+                "役職手当",
+                "別居手当"
+            ],
+            "answer": 3,
+            "explanation": "除外7手当は家族・通勤・住宅・別居・子女教育・臨時・1か月超賞与。役職手当は含まれない。"
+        },
+        {
+            "question_id": "A-30",
+            "display_no": 5,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "月給制の従業員の欠勤控除について、日割り計算の基本的な考え方として正しいものはどれか。",
+            "choices": [
+                "月給÷30日×欠勤日数",
+                "月給÷暦日数×欠勤日数",
+                "月給÷所定労働日数×欠勤日数",
+                "基本給のみ÷所定労働日数×欠勤日数"
+            ],
+            "answer": 3,
+            "explanation": "欠勤控除は月給÷所定労働日数×欠勤日数で計算するのが一般的。"
+        }
+    ]
+}

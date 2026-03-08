@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_judgement_tax_03",
+    "family_id": "judgement_tax",
+    "variant_no": 3,
+    "version": "1.0.0",
+    "title": "課税・非課税の判定 #3",
+    "description": "非課税限度額・社宅",
+    "questions": [
+        {
+            "question_id": "A-13",
+            "display_no": 1,
+            "unit": "10_課税非課税判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "電車・バスを利用する場合の通勤手当の所得税上の非課税限度額（月額）として正しいものはどれか。",
+            "choices": [
+                "5万円",
+                "10万円",
+                "15万円",
+                "20万円"
+            ],
+            "answer": 3,
+            "explanation": "電車・バスの通勤手当の非課税上限は月額15万円。超えた部分は課税対象。"
+        },
+        {
+            "question_id": "B-25",
+            "display_no": 2,
+            "unit": "10_課税非課税判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "永年勤続表彰として支給する旅行券（勤続20年・社会通念上相当額）の所得税上の取り扱いとして正しいものはどれか。",
+            "choices": [
+                "全額課税",
+                "非課税（社会通念上相当額のため）",
+                "10万円まで非課税",
+                "旅行券は現物支給のため一律課税"
+            ],
+            "answer": 2,
+            "explanation": "永年勤続表彰（社会通念上相当額）は非課税。ただし現金での支給は課税。"
+        },
+        {
+            "question_id": "C-26",
+            "display_no": 3,
+            "unit": "10_課税非課税判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "社宅を無償で提供した場合の所得税の取り扱いとして正しいものはどれか。",
+            "choices": [
+                "福利厚生として全額非課税",
+                "賃貸料相当額が現物給与として課税される",
+                "固定資産税評価額の50%が課税",
+                "社宅は非課税で報酬にも算入しない"
+            ],
+            "answer": 2,
+            "explanation": "社宅の無償提供→賃貸料相当額が現物給与として課税。適正額を徴収していれば非課税。"
+        },
+        {
+            "question_id": "C-03",
+            "display_no": 4,
+            "unit": "06_支給項目",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "精皆勤手当の割増賃金に関する取り扱いとして正しいものはどれか。",
+            "choices": [
+                "割増賃金の基礎から除外できる",
+                "割増賃金の基礎に算入しなければならない",
+                "支給額によって算入・除外が変わる",
+                "労使協定があれば除外できる"
+            ],
+            "answer": 2,
+            "explanation": "精皆勤手当は割増賃金の基礎に算入。除外7手当に含まれない。"
+        },
+        {
+            "question_id": "B-32",
+            "display_no": 5,
+            "unit": "06_支給項目",
+            "type": "judgement",
+            "trap_point": "通勤手当の3軸",
+            "difficulty": "hard",
+            "question": "月額12万円の通勤手当（電車定期券代実費）について、正しい3軸の組み合わせはどれか。",
+            "choices": [
+                "所得税課税・社保報酬算入・割増基礎算入",
+                "所得税非課税・社保報酬算入・割増基礎除外",
+                "所得税非課税・社保報酬非算入・割増基礎除外",
+                "所得税非課税・社保報酬算入・割増基礎算入"
+            ],
+            "answer": 2,
+            "explanation": "通勤手当（15万以内）：所得税非課税・社保報酬算入・割増基礎除外。"
+        }
+    ]
+}

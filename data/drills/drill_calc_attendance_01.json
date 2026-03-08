@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_calc_attendance_01",
+    "family_id": "calc_attendance",
+    "variant_no": 1,
+    "version": "1.0.0",
+    "title": "勤怠・割増賃金 #1",
+    "description": "法定労働・割増率の基礎",
+    "questions": [
+        {
+            "question_id": "A-01",
+            "display_no": 1,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "労働基準法上、1日の法定労働時間の上限として正しいものはどれか。",
+            "choices": [
+                "6時間",
+                "7時間30分",
+                "8時間",
+                "10時間"
+            ],
+            "answer": 3,
+            "explanation": "労基法第32条により、1日の法定労働時間は8時間。"
+        },
+        {
+            "question_id": "A-02",
+            "display_no": 2,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "法定時間外労働に対する割増賃金率（月60時間以内）として正しいものはどれか。",
+            "choices": [
+                "10%以上",
+                "25%以上",
+                "35%以上",
+                "50%以上"
+            ],
+            "answer": 2,
+            "explanation": "月60時間以内の法定時間外労働の割増率は25%以上。60時間超は50%以上。"
+        },
+        {
+            "question_id": "A-03",
+            "display_no": 3,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": "役職手当は除外不可",
+            "difficulty": "standard",
+            "question": "以下のうち、割増賃金の計算基礎から除外できる手当はどれか。",
+            "choices": [
+                "役職手当",
+                "精皆勤手当",
+                "通勤手当",
+                "資格手当"
+            ],
+            "answer": 3,
+            "explanation": "除外できるのは7手当（家族・通勤・住宅・別居・子女教育・臨時・1か月超賞与）。役職手当・精皆勤手当・資格手当は除外不可。"
+        },
+        {
+            "question_id": "A-04",
+            "display_no": 4,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "法定休日労働に対する割増賃金率として正しいものはどれか。",
+            "choices": [
+                "25%以上",
+                "30%以上",
+                "35%以上",
+                "50%以上"
+            ],
+            "answer": 3,
+            "explanation": "法定休日労働の割増率は35%以上。所定休日の労働は法定時間外として25%。"
+        },
+        {
+            "question_id": "A-05",
+            "display_no": 5,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "深夜労働（22:00〜5:00）の時間外労働の割増率（法定時間外＋深夜）として正しいものはどれか。",
+            "choices": [
+                "25%",
+                "35%",
+                "50%",
+                "60%"
+            ],
+            "answer": 3,
+            "explanation": "法定時間外25%＋深夜25%＝50%。休日＋深夜の場合は35%＋25%＝60%。"
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_judgement_social_insurance_03",
+    "family_id": "judgement_social_insurance",
+    "variant_no": 3,
+    "version": "1.0.0",
+    "title": "社保・報酬該当性 #3",
+    "description": "届出の期限と提出先",
+    "questions": [
+        {
+            "question_id": "A-22",
+            "display_no": 1,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "健保・厚年の資格取得届の提出期限として正しいものはどれか。",
+            "choices": [
+                "採用日から3日以内",
+                "採用日から5日以内",
+                "採用した月の翌月10日まで",
+                "採用した月の末日まで"
+            ],
+            "answer": 2,
+            "explanation": "健保・厚年の資格取得届は事実発生日（採用日）から5日以内に年金事務所へ提出。"
+        },
+        {
+            "question_id": "A-23",
+            "display_no": 2,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": "提出先はハローワーク",
+            "difficulty": "standard",
+            "question": "雇用保険の被保険者資格取得届の提出先と期限として正しいものはどれか。",
+            "choices": [
+                "年金事務所・5日以内",
+                "年金事務所・翌月10日まで",
+                "ハローワーク・5日以内",
+                "ハローワーク・翌月10日まで"
+            ],
+            "answer": 4,
+            "explanation": "雇用保険の資格取得届はハローワークに翌月10日までに提出。健保厚年の5日以内とは異なる。"
+        },
+        {
+            "question_id": "B-13",
+            "display_no": 3,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "賞与支払届の提出期限として正しいものはどれか。",
+            "choices": [
+                "賞与支払日の前日まで",
+                "賞与支払日から3日以内",
+                "賞与支払日から5日以内",
+                "賞与を支払った月の翌月10日まで"
+            ],
+            "answer": 3,
+            "explanation": "賞与支払届は賞与支払日から5日以内に年金事務所へ提出。"
+        },
+        {
+            "question_id": "C-13",
+            "display_no": 4,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "従業員が1月15日に入社した。健保・厚年の資格取得届の提出期限として正しいものはどれか。",
+            "choices": [
+                "1月16日まで",
+                "1月20日まで",
+                "1月31日まで",
+                "2月10日まで"
+            ],
+            "answer": 2,
+            "explanation": "健保・厚年の資格取得届は事実発生日から5日以内。1月15日＋5日＝1月20日。"
+        },
+        {
+            "question_id": "C-15",
+            "display_no": 5,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "育児休業給付金の支給申請について正しいものはどれか。",
+            "choices": [
+                "毎月ハローワークに申請する",
+                "2か月ごとにハローワーク（事業主経由）に申請する",
+                "育休終了後に一括してハローワークに申請する",
+                "協会けんぽに2か月ごとに申請する"
+            ],
+            "answer": 2,
+            "explanation": "育児休業給付金は原則2か月ごとにハローワーク（事業主を経由）に申請。"
+        }
+    ]
+}

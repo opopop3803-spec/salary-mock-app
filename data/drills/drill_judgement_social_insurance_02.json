@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_judgement_social_insurance_02",
+    "family_id": "judgement_social_insurance",
+    "variant_no": 2,
+    "version": "1.0.0",
+    "title": "社保・報酬該当性 #2",
+    "description": "報酬の定義と現物給与",
+    "questions": [
+        {
+            "question_id": "A-17",
+            "display_no": 1,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "社会保険における「報酬」の定義として最も適切なものはどれか。",
+            "choices": [
+                "事業所が労働者に毎月支払うすべての金銭",
+                "労働の対償として事業所から定期的に支払われる金銭・現物",
+                "基本給のみ（各種手当は含まない）",
+                "課税所得となる給与収入の合計額"
+            ],
+            "answer": 2,
+            "explanation": "報酬は「労働の対償として定期的に支払われる金銭・現物」。基本給だけでなく通勤手当等も含む。"
+        },
+        {
+            "question_id": "B-08",
+            "display_no": 2,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "退職金の社会保険における取り扱いとして正しいものはどれか。",
+            "choices": [
+                "報酬として標準報酬月額に算入する",
+                "標準賞与額として保険料を計算する",
+                "報酬にも賞与にも含まれず社保料はかからない",
+                "退職月の報酬に上乗せする"
+            ],
+            "answer": 3,
+            "explanation": "退職金は報酬にも賞与にも含まれず、社会保険料の対象外。"
+        },
+        {
+            "question_id": "B-29",
+            "display_no": 3,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "毎月定額3,000円で支給される在宅勤務手当の社保報酬の扱いとして正しいものはどれか。",
+            "choices": [
+                "実費弁償として報酬に含まない",
+                "テレワーク手当は一律に非課税",
+                "毎月定額のため労働の対償として報酬に含む",
+                "会社の方針次第で算入・非算入を選択できる"
+            ],
+            "answer": 3,
+            "explanation": "毎月定額の在宅勤務手当は労働の対償として報酬に算入。実費精算方式の場合は報酬に含まない。"
+        },
+        {
+            "question_id": "C-07",
+            "display_no": 4,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "賞与が「報酬」として標準報酬月額の算定に含まれるのはどの場合か。",
+            "choices": [
+                "年1回支給",
+                "年2回支給",
+                "年3回支給",
+                "年4回以上支給"
+            ],
+            "answer": 4,
+            "explanation": "年4回以上の定期賞与は「報酬」として標準報酬月額に含める。年3回以下は標準賞与額。"
+        },
+        {
+            "question_id": "C-08",
+            "display_no": 5,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "社会保険における現物給与の取り扱いとして正しいものはどれか。",
+            "choices": [
+                "現物給与はすべて報酬に含まれない",
+                "食事・住宅等は厚生労働大臣が定める価額で報酬に算入する",
+                "現物給与は市場価格で報酬に算入する",
+                "通貨に換算できないため報酬に含めない"
+            ],
+            "answer": 2,
+            "explanation": "現物給与は厚生労働大臣が定める価額で報酬に算入。市場価格ではない。"
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_judgement_tax_01",
+    "family_id": "judgement_tax",
+    "variant_no": 1,
+    "version": "1.0.0",
+    "title": "課税・非課税の判定 #1",
+    "description": "課税/非課税の基本判定",
+    "questions": [
+        {
+            "question_id": "A-14",
+            "display_no": 1,
+            "unit": "10_課税非課税判定",
+            "type": "judgement",
+            "trap_point": "住宅手当（現金）は全額課税",
+            "difficulty": "standard",
+            "question": "月額30,000円の住宅手当（現金支給）の所得税上の取り扱いとして正しいものはどれか。",
+            "choices": [
+                "全額非課税",
+                "15,000円まで非課税",
+                "全額課税",
+                "社宅と同様に条件付き非課税"
+            ],
+            "answer": 3,
+            "explanation": "住宅手当（現金支給）は社宅とは異なり全額課税。社宅は適正賃料を徴収していれば非課税。"
+        },
+        {
+            "question_id": "A-15",
+            "display_no": 2,
+            "unit": "10_課税非課税判定",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "以下のうち、所得税が非課税となるものはどれか。",
+            "choices": [
+                "月額50,000円の役職手当",
+                "月額10,000円の精勤手当",
+                "社会通念上相当額の入院見舞金5,000円",
+                "月額20,000円の家族手当"
+            ],
+            "answer": 3,
+            "explanation": "慶弔見舞金（社会通念上相当額）は非課税。役職手当・精勤手当・家族手当はいずれも課税対象。"
+        },
+        {
+            "question_id": "B-06",
+            "display_no": 3,
+            "unit": "10_課税非課税判定",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "社宅（会社所有住宅）を従業員に提供する場合の課税について正しいものはどれか。",
+            "choices": [
+                "社宅は現物支給なので常に非課税",
+                "適切な賃料相当額を従業員から徴収している場合は非課税",
+                "社宅は現金の住宅手当と同様に全額課税",
+                "賃料を徴収しなくても非課税"
+            ],
+            "answer": 2,
+            "explanation": "社宅は適正な賃料相当額（通達基準）を徴収していれば非課税。無償提供は差額が課税。"
+        },
+        {
+            "question_id": "B-24",
+            "display_no": 4,
+            "unit": "10_課税非課税判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "解雇予告手当の所得税上の取り扱いとして正しいものはどれか。",
+            "choices": [
+                "給与所得として源泉徴収する",
+                "退職所得として取り扱う",
+                "一時所得として取り扱う",
+                "非課税所得"
+            ],
+            "answer": 2,
+            "explanation": "解雇予告手当は退職所得として取り扱う。給与所得ではない。"
+        },
+        {
+            "question_id": "C-25",
+            "display_no": 5,
+            "unit": "10_課税非課税判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "自動車通勤の場合の通勤手当の非課税限度額について正しいものはどれか。",
+            "choices": [
+                "電車・バスと同様に月額15万円が上限",
+                "片道の通勤距離に応じて非課税限度額が段階的に定められている",
+                "自動車通勤の場合は全額課税",
+                "ガソリン代の実費のみ非課税"
+            ],
+            "answer": 2,
+            "explanation": "自動車通勤は片道の通勤距離に応じて非課税限度額が段階的に定められている。"
+        }
+    ]
+}

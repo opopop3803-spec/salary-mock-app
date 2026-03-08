@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <meta name="description" content="給与計算実務能力検定2級 模擬試験アプリ — A/B/C から選んで受験">
+  <meta name="description" content="給与計算実務能力検定2級 模擬試験＆短問演習アプリ">
   <title>給与検定 模擬試験</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,14 +12,39 @@
 <body>
   <div class="container">
 
-    <!-- ===== Exam Select Screen ===== -->
-    <div id="select-screen" class="screen active">
+    <!-- ===== Mode Select Screen ===== -->
+    <div id="mode-screen" class="screen active">
       <div class="select-header">
         <h1>📝 給与検定 模擬試験</h1>
-        <p class="select-sub">給与計算実務能力検定2級<br>模擬試験を選んで受験できます</p>
+        <p class="select-sub">給与計算実務能力検定2級</p>
+      </div>
+      <div class="mode-buttons">
+        <button class="mode-card" id="btn-mode-mock">
+          <span class="mode-icon">📋</span>
+          <div class="mode-info">
+            <h2>フル模試</h2>
+            <p>40問 / 100点満点<br>本番同等の通し演習</p>
+          </div>
+        </button>
+        <button class="mode-card" id="btn-mode-drill">
+          <span class="mode-icon">⚡</span>
+          <div class="mode-info">
+            <h2>短問演習</h2>
+            <p>5〜8問 / テーマ別<br>スキマ時間で弱点補強</p>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== Exam / Drill Select Screen ===== -->
+    <div id="select-screen" class="screen">
+      <div class="select-header">
+        <button id="btn-back-mode" class="btn btn-ghost btn-back">← モード選択</button>
+        <h1 id="select-title"></h1>
+        <p id="select-sub" class="select-sub"></p>
       </div>
       <div id="exam-list" class="exam-list">
-        <!-- exams.json から動的に描画 -->
+        <!-- 動的に描画 -->
       </div>
     </div>
 

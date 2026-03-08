@@ -1,0 +1,110 @@
+{
+    "drill_id": "drill_judgement_social_insurance",
+    "version": "1.0.0",
+    "title": "社保・報酬該当性の判定",
+    "description": "報酬算入/非算入・届出先の判定問題を集中演習",
+    "questions": [
+        {
+            "question_id": "A-18",
+            "display_no": 1,
+            "unit": "11_報酬該当性判定",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "以下の給付のうち、社会保険の報酬に含まれないものはどれか。",
+            "choices": [
+                "月額30,000円の通勤手当",
+                "月額50,000円の住宅手当",
+                "社会通念上相当額の結婚祝い金5万円",
+                "月額20,000円の家族手当"
+            ],
+            "answer": 3,
+            "explanation": "結婚祝金は臨時・恩恵的給付であり報酬に含まない。通勤手当・住宅手当・家族手当は報酬に算入。"
+        },
+        {
+            "question_id": "A-19",
+            "display_no": 2,
+            "unit": "11_報酬該当性判定",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "年4回以上定期的に支給される賞与の社会保険上の扱いとして正しいものはどれか。",
+            "choices": [
+                "標準賞与額として処理する",
+                "報酬として標準報酬月額の算定に含める",
+                "保険料の対象とならない",
+                "税引き後の金額を標準賞与額として処理する"
+            ],
+            "answer": 2,
+            "explanation": "年4回以上の定期賞与は「報酬」として標準報酬月額に含める。年3回以下は標準賞与額として別処理。"
+        },
+        {
+            "question_id": "B-07",
+            "display_no": 3,
+            "unit": "11_報酬該当性判定",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "以下の給付のうち、社会保険の報酬に含まれるものはどれか。",
+            "choices": [
+                "傷病手当金",
+                "結婚祝金3万円",
+                "会社の社宅提供（賃貸料相当額との差額）",
+                "実費精算の出張旅費"
+            ],
+            "answer": 3,
+            "explanation": "社宅は現物給与として報酬に算入。傷病手当金は保険給付、結婚祝金は恩恵的給付、出張旅費は実費精算で報酬に含まない。"
+        },
+        {
+            "question_id": "B-29",
+            "display_no": 4,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "毎月定額3,000円で支給される在宅勤務手当の社保報酬の扱いとして正しいものはどれか。",
+            "choices": [
+                "実費弁償として報酬に含まない",
+                "テレワーク手当は一律に非課税",
+                "毎月定額のため労働の対償として報酬に含む",
+                "会社の方針次第で算入・非算入を選択できる"
+            ],
+            "answer": 3,
+            "explanation": "毎月定額の在宅勤務手当は労働の対償として報酬に算入。実費精算方式の場合は報酬に含まない。"
+        },
+        {
+            "question_id": "C-07",
+            "display_no": 5,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "賞与が「報酬」として標準報酬月額の算定に含まれるのはどの場合か。",
+            "choices": [
+                "年1回支給",
+                "年2回支給",
+                "年3回支給",
+                "年4回以上支給"
+            ],
+            "answer": 4,
+            "explanation": "年4回以上の定期賞与は「報酬」として標準報酬月額に含める。年3回以下は標準賞与額。"
+        },
+        {
+            "question_id": "C-29",
+            "display_no": 6,
+            "unit": "11_報酬該当性判定",
+            "type": "judgement",
+            "trap_point": "退職金は報酬に含まない",
+            "difficulty": "standard",
+            "question": "以下のうち、社保報酬の算定に関して正しくないものはどれか。",
+            "choices": [
+                "通勤手当は所得税では非課税だが社保の報酬には算入する",
+                "役職手当は社保の報酬に算入する",
+                "残業手当は社保の報酬に算入する",
+                "退職金は金額が大きいため社保の報酬に算入する"
+            ],
+            "answer": 4,
+            "explanation": "退職金は報酬にも賞与にも含まれず、社保料の対象外。金額の大小は関係ない。"
+        }
+    ]
+}

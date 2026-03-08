@@ -1,0 +1,242 @@
+{
+    "version": "3.0.0",
+    "question_bank_path": "data/bank/question_bank.json",
+    "families": [
+        {
+            "family_id": "judgement_social_insurance",
+            "title": "社保・報酬該当性の判定",
+            "icon": "⚖️",
+            "description": "報酬算入/非算入・届出先の判定を集中演習",
+            "mode": "generated",
+            "question_count": 5,
+            "selection_rules": {
+                "units": [
+                    "11_報酬該当性判定",
+                    "08_社会保険の事務手続"
+                ],
+                "types": null,
+                "trap_only": false
+            },
+            "repeat_policy": {
+                "cooldown_sessions": 2,
+                "max_history": 20
+            },
+            "pool_size": 26,
+            "recommend_next": "trap_mixed",
+            "review_files": [
+                "units/11_報酬該当性判定",
+                "units/08_社会保険の事務手続"
+            ]
+        },
+        {
+            "family_id": "trap_mixed",
+            "title": "ひっかけ論点ミックス",
+            "icon": "⚠️",
+            "description": "trap_point 問題を横断的に抽出演習",
+            "mode": "generated",
+            "question_count": 7,
+            "selection_rules": {
+                "units": null,
+                "types": null,
+                "trap_only": true
+            },
+            "repeat_policy": {
+                "cooldown_sessions": 2,
+                "max_history": 28
+            },
+            "pool_size": 38,
+            "recommend_next": "judgement_tax",
+            "review_files": []
+        },
+        {
+            "family_id": "judgement_tax",
+            "title": "課税・非課税の判定",
+            "icon": "⚖️",
+            "description": "所得税の課税/非課税を判定する力を鍛える",
+            "mode": "generated",
+            "question_count": 5,
+            "selection_rules": {
+                "units": [
+                    "10_課税非課税判定",
+                    "06_支給項目"
+                ],
+                "types": null,
+                "trap_only": false
+            },
+            "repeat_policy": {
+                "cooldown_sessions": 2,
+                "max_history": 15
+            },
+            "pool_size": 18,
+            "recommend_next": "judgement_social_insurance",
+            "review_files": [
+                "units/10_課税非課税判定",
+                "units/06_支給項目"
+            ]
+        },
+        {
+            "family_id": "year_end_basic",
+            "title": "年末調整の基礎",
+            "icon": "📖",
+            "description": "年末調整の対象者・控除・計算順序を確認",
+            "mode": "generated",
+            "question_count": 6,
+            "selection_rules": {
+                "units": [
+                    "13_年末調整"
+                ],
+                "types": null,
+                "trap_only": false
+            },
+            "repeat_policy": {
+                "cooldown_sessions": 2,
+                "max_history": 18
+            },
+            "pool_size": 22,
+            "recommend_next": "judgement_tax",
+            "review_files": [
+                "units/13_年末調整"
+            ]
+        },
+        {
+            "family_id": "procedure_social_insurance",
+            "title": "届出・手続の期限と提出先",
+            "icon": "📖",
+            "description": "資格取得届・喪失届等の期限と提出先を確認",
+            "mode": "generated",
+            "question_count": 5,
+            "selection_rules": {
+                "units": [
+                    "08_社会保険の事務手続"
+                ],
+                "types": null,
+                "trap_only": false
+            },
+            "repeat_policy": {
+                "cooldown_sessions": 2,
+                "max_history": 12
+            },
+            "pool_size": 16,
+            "recommend_next": "judgement_social_insurance",
+            "review_files": [
+                "units/08_社会保険の事務手続"
+            ]
+        },
+        {
+            "family_id": "calc_attendance",
+            "title": "勤怠・割増賃金の計算",
+            "icon": "🔢",
+            "description": "割増率の選択と時間外賃金の計算を集中演習",
+            "mode": "fixed",
+            "question_count": 5,
+            "selection_rules": {
+                "units": [
+                    "01_勤怠項目の計算"
+                ],
+                "types": null,
+                "trap_only": false
+            },
+            "pool_size": 14,
+            "fixed_variants": [
+                {
+                    "variant_no": 1,
+                    "file": "data/drills/drill_calc_attendance_01.json",
+                    "description": "法定労働・割増率の基礎"
+                },
+                {
+                    "variant_no": 2,
+                    "file": "data/drills/drill_calc_attendance_02.json",
+                    "description": "振替休日・欠勤控除・計算"
+                },
+                {
+                    "variant_no": 3,
+                    "file": "data/drills/drill_calc_attendance_03.json",
+                    "description": "B/C問題中心"
+                },
+                {
+                    "variant_no": 4,
+                    "file": "data/drills/drill_calc_attendance_04.json",
+                    "description": "割増賃金の計算集中"
+                },
+                {
+                    "variant_no": 5,
+                    "file": "data/drills/drill_calc_attendance_05.json",
+                    "description": "総復習"
+                }
+            ],
+            "recommend_next": "calc_deduction",
+            "review_files": [
+                "units/01_勤怠項目の計算"
+            ]
+        },
+        {
+            "family_id": "calc_deduction",
+            "title": "控除・賞与の計算",
+            "icon": "🔢",
+            "description": "社保料・賞与計算の数値問題を集中演習",
+            "mode": "fixed",
+            "question_count": 5,
+            "selection_rules": {
+                "units": [
+                    "02_控除項目",
+                    "03_賞与計算"
+                ],
+                "types": null,
+                "trap_only": false
+            },
+            "pool_size": 15,
+            "fixed_variants": [
+                {
+                    "variant_no": 1,
+                    "file": "data/drills/drill_calc_deduction_01.json",
+                    "description": "雇保・源泉・住民税"
+                },
+                {
+                    "variant_no": 2,
+                    "file": "data/drills/drill_calc_deduction_02.json",
+                    "description": "賞与計算の基礎"
+                },
+                {
+                    "variant_no": 3,
+                    "file": "data/drills/drill_calc_deduction_03.json",
+                    "description": "B/C問題中心"
+                },
+                {
+                    "variant_no": 4,
+                    "file": "data/drills/drill_calc_deduction_04.json",
+                    "description": "社保料計算集中"
+                },
+                {
+                    "variant_no": 5,
+                    "file": "data/drills/drill_calc_deduction_05.json",
+                    "description": "総復習"
+                }
+            ],
+            "recommend_next": "year_end_basic",
+            "review_files": [
+                "units/02_控除項目",
+                "units/03_賞与計算"
+            ]
+        },
+        {
+            "family_id": "mixed_easy",
+            "title": "基礎確認ミックス",
+            "icon": "🟢",
+            "description": "全単元から問題をランダム抽出した基礎力チェック",
+            "mode": "generated",
+            "question_count": 6,
+            "selection_rules": {
+                "units": null,
+                "types": null,
+                "trap_only": false
+            },
+            "repeat_policy": {
+                "cooldown_sessions": 2,
+                "max_history": 40
+            },
+            "pool_size": 120,
+            "recommend_next": "calc_attendance",
+            "review_files": []
+        }
+    ]
+}

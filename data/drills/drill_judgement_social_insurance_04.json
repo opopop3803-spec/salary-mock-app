@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_judgement_social_insurance_04",
+    "family_id": "judgement_social_insurance",
+    "variant_no": 4,
+    "version": "1.0.0",
+    "title": "社保・報酬該当性 #4",
+    "description": "資格喪失と育休の判定",
+    "questions": [
+        {
+            "question_id": "A-24",
+            "display_no": 1,
+            "unit": "08_社会保険の事務手続",
+            "type": "judgement",
+            "trap_point": "育休中も資格は喪失しない",
+            "difficulty": "standard",
+            "question": "以下のうち、育児休業中の社会保険の取り扱いとして正しいものはどれか。",
+            "choices": [
+                "育児休業中は健保・厚年の資格を喪失する",
+                "育休中の社保料は会社負担分のみ免除される",
+                "育休中の社保料は本人・会社双方とも免除申請が可能",
+                "育休中は雇用保険料から育児休業給付金が自動支給される"
+            ],
+            "answer": 3,
+            "explanation": "育休中は健保・厚年の資格を維持したまま、申請により本人・会社双方の保険料が免除される。"
+        },
+        {
+            "question_id": "B-14",
+            "display_no": 2,
+            "unit": "08_社会保険の事務手続",
+            "type": "judgement",
+            "trap_point": "住民税は市区町村（年金事務所ではない）",
+            "difficulty": "standard",
+            "question": "以下の届出の提出先の組み合わせで正しくないものはどれか。",
+            "choices": [
+                "算定基礎届 → 年金事務所",
+                "雇保の離職証明書 → ハローワーク",
+                "労災の療養補償給付 → 労働基準監督署",
+                "住民税の特別徴収届 → 年金事務所"
+            ],
+            "answer": 4,
+            "explanation": "住民税の届出先は市区町村。年金事務所は社保関係の届出先。"
+        },
+        {
+            "question_id": "B-27",
+            "display_no": 3,
+            "unit": "08_社会保険の事務手続",
+            "type": "judgement",
+            "trap_point": "育休は資格喪失しない",
+            "difficulty": "standard",
+            "question": "以下のうち、資格喪失届（健保・厚年）の提出事由として正しくないものはどれか。",
+            "choices": [
+                "従業員が退職した",
+                "従業員が70歳に達した（厚生年金のみ）",
+                "従業員が育児休業を取得した",
+                "従業員が死亡した"
+            ],
+            "answer": 3,
+            "explanation": "育児休業は資格喪失事由ではない。資格を維持したまま保険料免除の申請が可能。"
+        },
+        {
+            "question_id": "C-14",
+            "display_no": 4,
+            "unit": "08_社会保険の事務手続",
+            "type": "judgement",
+            "trap_point": "資格喪失日は退職日の翌日",
+            "difficulty": "hard",
+            "question": "従業員が3月31日に退職した場合、資格喪失届の記載事項「資格喪失日」として正しいものはどれか。",
+            "choices": [
+                "3月31日",
+                "4月1日",
+                "3月30日",
+                "退職届の提出日"
+            ],
+            "answer": 2,
+            "explanation": "資格喪失日は退職日の翌日。3月31日退職→4月1日が資格喪失日。"
+        },
+        {
+            "question_id": "C-32",
+            "display_no": 5,
+            "unit": "08_社会保険の事務手続",
+            "type": "judgement",
+            "trap_point": "退職日でなく喪失日から5日以内",
+            "difficulty": "hard",
+            "question": "社保の資格喪失届の「期限」と「期限の起算日」として正しいものはどれか。",
+            "choices": [
+                "退職日から5日以内",
+                "退職日の翌日（資格喪失日）から5日以内",
+                "退職日の翌月10日まで",
+                "退職日から14日以内"
+            ],
+            "answer": 2,
+            "explanation": "資格喪失届の期限は資格喪失日（退職日の翌日）から5日以内。退職日からではない。"
+        }
+    ]
+}

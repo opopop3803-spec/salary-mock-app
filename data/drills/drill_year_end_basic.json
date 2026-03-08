@@ -1,0 +1,127 @@
+{
+    "drill_id": "drill_year_end_basic",
+    "version": "1.0.0",
+    "title": "年末調整の基礎",
+    "description": "年末調整の対象者・控除・計算順序を確認",
+    "questions": [
+        {
+            "question_id": "A-25",
+            "display_no": 1,
+            "unit": "13_年末調整",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "年末調整の目的として正しいものはどれか。",
+            "choices": [
+                "従業員の住民税額を確定する",
+                "毎月の源泉徴収税額の合計と年間の正確な所得税額との差額を精算する",
+                "社会保険料の年間精算を行う",
+                "従業員の確定申告を会社が代行する"
+            ],
+            "answer": 2,
+            "explanation": "年末調整は毎月の概算源泉徴収額の合計と、年間の正確な所得税額の差額を精算する手続き。"
+        },
+        {
+            "question_id": "A-26",
+            "display_no": 2,
+            "unit": "13_年末調整",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "年末調整の対象者として正しいものはどれか。",
+            "choices": [
+                "年間給与収入が2,000万円を超える者",
+                "乙欄が適用されている者",
+                "扶養控除等申告書を提出している甲欄適用者",
+                "すべての給与所得者"
+            ],
+            "answer": 3,
+            "explanation": "年末調整の対象は甲欄適用者（扶養控除等申告書提出者）。年収2,000万円超や乙欄適用者は対象外。"
+        },
+        {
+            "question_id": "A-27",
+            "display_no": 3,
+            "unit": "13_年末調整",
+            "type": "knowledge",
+            "trap_point": "医療費控除は年末調整不可",
+            "difficulty": "standard",
+            "question": "以下の所得控除のうち、年末調整では適用できないものはどれか。",
+            "choices": [
+                "社会保険料控除",
+                "生命保険料控除",
+                "医療費控除",
+                "配偶者控除"
+            ],
+            "answer": 3,
+            "explanation": "医療費控除は確定申告でのみ適用。年末調整で適用できるのは社保料・生保料・配偶者控除等。"
+        },
+        {
+            "question_id": "A-28",
+            "display_no": 4,
+            "unit": "13_年末調整",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "住宅ローン控除の年末調整での適用について正しいものはどれか。",
+            "choices": [
+                "初年度から年末調整で適用できる",
+                "初年度は確定申告、2年目以降は年末調整で適用できる",
+                "すべての年度で確定申告が必要",
+                "住宅ローン控除は年末調整の対象外"
+            ],
+            "answer": 2,
+            "explanation": "住宅ローン控除は初年度のみ確定申告が必要。2年目以降は年末調整で適用可能。"
+        },
+        {
+            "question_id": "B-16",
+            "display_no": 5,
+            "unit": "13_年末調整",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "年末調整の対象とならないケースはどれか。",
+            "choices": [
+                "12月に最後の給与の支払いを受けて退職する者",
+                "死亡により退職した者",
+                "年の中途で退職し、年中に再就職しなかった者",
+                "12月31日時点で在籍している甲欄適用者"
+            ],
+            "answer": 3,
+            "explanation": "年の中途退職で再就職しなかった者は年末調整の対象外（確定申告が必要）。"
+        },
+        {
+            "question_id": "B-17",
+            "display_no": 6,
+            "unit": "13_年末調整",
+            "type": "judgement",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "以下の控除のうち、年末調整で適用できるものはどれか。",
+            "choices": [
+                "医療費控除",
+                "雑損控除",
+                "寄附金控除（所得税分）",
+                "生命保険料控除"
+            ],
+            "answer": 4,
+            "explanation": "生命保険料控除は年末調整で適用可。医療費・雑損・寄附金控除は確定申告のみ。"
+        },
+        {
+            "question_id": "C-16",
+            "display_no": 7,
+            "unit": "13_年末調整",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "年末調整の計算手順として正しい順序はどれか。",
+            "choices": [
+                "年間給与→所得控除→給与所得控除→税額→過不足精算",
+                "年間給与→給与所得控除→所得控除→税額→過不足精算",
+                "年間給与→税額→給与所得控除→所得控除→過不足精算",
+                "年間給与→給与所得控除→税額→所得控除→過不足精算"
+            ],
+            "answer": 2,
+            "explanation": "年間給与→給与所得控除→課税所得（所得控除を差引）→税額→過不足精算。"
+        }
+    ]
+}

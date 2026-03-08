@@ -63,7 +63,64 @@ body {
   display: flex;
 }
 
-/* --- Exam Select Screen --- */
+/* --- Mode Select Screen --- */
+.mode-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mode-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.1s;
+  font-family: inherit;
+  color: var(--text);
+}
+
+.mode-card:hover,
+.mode-card:focus {
+  border-color: var(--primary);
+  background: var(--primary-dim);
+}
+
+.mode-card:active {
+  transform: scale(0.98);
+}
+
+.mode-icon {
+  font-size: 2rem;
+}
+
+.mode-info h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.mode-info p {
+  color: var(--text-sub);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+}
+
+/* --- Exam / Drill Select Screen --- */
 .select-header {
   text-align: center;
   padding: 24px 0 16px;
@@ -163,6 +220,125 @@ body {
   background: var(--surface2);
   color: var(--text-sub);
   border: 1px solid var(--border);
+}
+
+.drill-badge {
+  background: rgba(139, 92, 246, 0.15);
+  color: #a78bfa;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.drill-result-header h2 {
+  font-size: 1.2rem;
+}
+
+/* --- Family / Variant --- */
+.family-group {
+  margin-bottom: 8px;
+}
+
+.family-header {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--text);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.family-header:hover,
+.family-header:focus {
+  border-color: var(--primary);
+  background: var(--primary-dim);
+}
+
+.family-count {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(139, 92, 246, 0.15);
+  color: #a78bfa;
+  font-weight: 600;
+}
+
+.mode-badge {
+  font-size: 0.68rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mode-badge.generated {
+  background: rgba(52, 211, 153, 0.15);
+  color: #34d399;
+}
+
+.mode-badge.fixed {
+  background: rgba(96, 165, 250, 0.15);
+  color: #60a5fa;
+}
+
+.variant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 0 0 12px;
+  overflow: hidden;
+  max-height: 500px;
+  transition: max-height 0.25s ease, opacity 0.2s;
+  opacity: 1;
+}
+
+.variant-list.collapsed {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+}
+
+.variant-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--text);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.variant-btn:hover,
+.variant-btn:focus {
+  border-color: var(--primary);
+  background: var(--primary-dim);
+}
+
+.variant-no {
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--primary);
+  min-width: 28px;
+}
+
+.variant-desc {
+  flex: 1;
+  font-size: 0.85rem;
+}
+
+.variant-info {
+  font-size: 0.72rem;
+  color: var(--text-sub);
+  white-space: nowrap;
 }
 
 /* --- Progress Bar --- */

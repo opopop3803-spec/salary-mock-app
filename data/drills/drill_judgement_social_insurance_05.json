@@ -1,0 +1,95 @@
+{
+    "drill_id": "drill_judgement_social_insurance_05",
+    "family_id": "judgement_social_insurance",
+    "variant_no": 5,
+    "version": "1.0.0",
+    "title": "社保・報酬該当性 #5",
+    "description": "手続・申請の詳細",
+    "questions": [
+        {
+            "question_id": "A-34",
+            "display_no": 1,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "傷病手当金の申請書の提出先として正しいものはどれか。",
+            "choices": [
+                "労働基準監督署",
+                "ハローワーク",
+                "協会けんぽ（または健保組合）",
+                "年金事務所"
+            ],
+            "answer": 3,
+            "explanation": "傷病手当金は健康保険の給付。申請先は協会けんぽまたは健保組合。労基署は労災。"
+        },
+        {
+            "question_id": "A-35",
+            "display_no": 2,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "労働保険の年度更新（概算・確定保険料の申告・納付）の期限として正しいものはどれか。",
+            "choices": [
+                "毎年4月1日から4月30日",
+                "毎年5月1日から5月31日",
+                "毎年6月1日から7月10日",
+                "毎年7月1日から8月31日"
+            ],
+            "answer": 3,
+            "explanation": "労働保険の年度更新は毎年6月1日〜7月10日。算定基礎届も同時期（7月10日まで）。"
+        },
+        {
+            "question_id": "B-15",
+            "display_no": 3,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "傷病手当金と出産手当金の申請先として正しいものはどれか。",
+            "choices": [
+                "傷病手当金はハローワーク、出産手当金は年金事務所",
+                "いずれも協会けんぽ（または健保組合）",
+                "傷病手当金は労基署に申請",
+                "出産手当金は市区町村に申請"
+            ],
+            "answer": 2,
+            "explanation": "傷病手当金・出産手当金はいずれも健康保険の給付であり、協会けんぽ（または健保組合）に申請。"
+        },
+        {
+            "question_id": "B-28",
+            "display_no": 4,
+            "unit": "08_社会保険の事務手続",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "standard",
+            "question": "被扶養者（異動）届の提出期限として正しいものはどれか。",
+            "choices": [
+                "事実発生から5日以内",
+                "事実発生から14日以内",
+                "事実発生から速やかに（法定期限の具体的定めなし）",
+                "事実発生の翌月10日まで"
+            ],
+            "answer": 3,
+            "explanation": "被扶養者届は「速やかに」。実務上は5日以内が推奨。"
+        },
+        {
+            "question_id": "C-33",
+            "display_no": 5,
+            "unit": "08_社会保険の事務手続",
+            "type": "judgement",
+            "trap_point": "賞与支払届は5日以内（翌月10日ではない）",
+            "difficulty": "hard",
+            "question": "以下の届出の「期限」の組み合わせで正しくないものはどれか。",
+            "choices": [
+                "健保・厚年の資格取得届 → 5日以内",
+                "雇保の資格取得届 → 翌月10日まで",
+                "賞与支払届 → 翌月10日まで",
+                "被扶養者（異動）届 → 速やかに"
+            ],
+            "answer": 3,
+            "explanation": "賞与支払届は5日以内。翌月10日までは雇保の資格取得届の期限。"
+        }
+    ]
+}

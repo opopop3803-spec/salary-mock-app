@@ -1,0 +1,144 @@
+{
+    "drill_id": "drill_mixed_easy",
+    "version": "1.0.0",
+    "title": "基礎確認ミックス",
+    "description": "全単元から easy 問題を集めた基礎力チェック",
+    "questions": [
+        {
+            "question_id": "A-01",
+            "display_no": 1,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "労働基準法上、1日の法定労働時間の上限として正しいものはどれか。",
+            "choices": [
+                "6時間",
+                "7時間30分",
+                "8時間",
+                "10時間"
+            ],
+            "answer": 3,
+            "explanation": "労基法第32条により、1日の法定労働時間は8時間。"
+        },
+        {
+            "question_id": "A-07",
+            "display_no": 2,
+            "unit": "04_社会保険制度",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "健康保険の被保険者となれない者として正しいものはどれか。",
+            "choices": [
+                "正規雇用のフルタイム従業員",
+                "所定労働時間が正社員の4分の3以上のパート従業員",
+                "日雇い特例被保険者の要件を満たす者",
+                "事業所に使用されない自営業者"
+            ],
+            "answer": 4,
+            "explanation": "健保の被保険者は適用事業所に使用される者。自営業者は国保の対象であり健保の被保険者にはならない。"
+        },
+        {
+            "question_id": "A-08",
+            "display_no": 3,
+            "unit": "04_社会保険制度",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "介護保険の第2号被保険者の年齢要件として正しいものはどれか。",
+            "choices": [
+                "20歳以上40歳未満",
+                "40歳以上65歳未満",
+                "65歳以上75歳未満",
+                "75歳以上"
+            ],
+            "answer": 2,
+            "explanation": "介護保険の第2号被保険者は40歳以上65歳未満の医療保険加入者。65歳以上は第1号被保険者。"
+        },
+        {
+            "question_id": "A-09",
+            "display_no": 4,
+            "unit": "04_社会保険制度",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "厚生年金保険の保険料率（労使合計）として正しいものはどれか。",
+            "choices": [
+                "14.0%",
+                "16.5%",
+                "18.3%",
+                "20.0%"
+            ],
+            "answer": 3,
+            "explanation": "厚生年金保険料率は18.3%（2017年9月以降固定）。労使折半で各9.15%。"
+        },
+        {
+            "question_id": "A-13",
+            "display_no": 5,
+            "unit": "10_課税非課税判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "電車・バスを利用する場合の通勤手当の所得税上の非課税限度額（月額）として正しいものはどれか。",
+            "choices": [
+                "5万円",
+                "10万円",
+                "15万円",
+                "20万円"
+            ],
+            "answer": 3,
+            "explanation": "電車・バスの通勤手当の非課税上限は月額15万円。超えた部分は課税対象。"
+        },
+        {
+            "question_id": "B-01",
+            "display_no": 6,
+            "unit": "01_勤怠項目の計算",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "月60時間を超える法定時間外労働に対する割増賃金率として正しいものはどれか。",
+            "choices": [
+                "25%以上",
+                "35%以上",
+                "50%以上",
+                "60%以上"
+            ],
+            "answer": 3,
+            "explanation": "月60時間超の法定時間外労働の割増率は50%以上。60時間以内は25%以上。"
+        },
+        {
+            "question_id": "B-08",
+            "display_no": 7,
+            "unit": "11_報酬該当性判定",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "退職金の社会保険における取り扱いとして正しいものはどれか。",
+            "choices": [
+                "報酬として標準報酬月額に算入する",
+                "標準賞与額として保険料を計算する",
+                "報酬にも賞与にも含まれず社保料はかからない",
+                "退職月の報酬に上乗せする"
+            ],
+            "answer": 3,
+            "explanation": "退職金は報酬にも賞与にも含まれず、社会保険料の対象外。"
+        },
+        {
+            "question_id": "C-09",
+            "display_no": 8,
+            "unit": "04_社会保険制度",
+            "type": "knowledge",
+            "trap_point": null,
+            "difficulty": "easy",
+            "question": "健康保険の被保険者が業務外の病気で連続して休んだ場合に受給できる給付はどれか。",
+            "choices": [
+                "休業補償給付",
+                "傷病手当金",
+                "傷病年金",
+                "療養補償給付"
+            ],
+            "answer": 2,
+            "explanation": "業務外の傷病→健保の傷病手当金。休業補償給付・療養補償給付は労災。"
+        }
+    ]
+}
