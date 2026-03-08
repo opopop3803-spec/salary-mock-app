@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="description" content="給与計算実務能力検定2級 模擬試験アプリ — A/B/C から選んで受験">
+  <title>給与検定 模擬試験</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- ===== Exam Select Screen ===== -->
+    <div id="select-screen" class="screen active">
+      <div class="select-header">
+        <h1>📝 給与検定 模擬試験</h1>
+        <p class="select-sub">給与計算実務能力検定2級<br>模擬試験を選んで受験できます</p>
+      </div>
+      <div id="exam-list" class="exam-list">
+        <!-- exams.json から動的に描画 -->
+      </div>
+    </div>
+
+    <!-- ===== Quiz Screen ===== -->
+    <div id="quiz-screen" class="screen">
+      <!-- Progress -->
+      <div class="progress-bar">
+        <span id="progress-text">1 / 40</span>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill" style="width:2.5%"></div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="question-card">
+        <div id="q-meta" class="question-meta"></div>
+        <div id="q-text" class="question-text"></div>
+        <div id="choices" class="choices"></div>
+        <div id="explanation" class="explanation">
+          <strong>解説：</strong><br>
+          <span id="expl-text"></span>
+        </div>
+      </div>
+
+      <!-- Bottom Actions -->
+      <div class="bottom-actions">
+        <button id="btn-prev" class="btn btn-ghost">← 前へ</button>
+        <button id="btn-flag" class="btn btn-flag">☆ 見直し</button>
+        <button id="btn-next" class="btn btn-primary" disabled>次へ →</button>
+      </div>
+    </div>
+
+    <!-- ===== Result Screen ===== -->
+    <div id="result-screen" class="screen">
+      <div id="result-scroll" class="result-scroll"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

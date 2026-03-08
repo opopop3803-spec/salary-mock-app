@@ -1,0 +1,47 @@
+{
+    "version": "1.0.0",
+    "exams": [
+        {
+            "exam_id": "mock_A",
+            "title": "模擬試験A",
+            "description": "基礎確認（全主要単元の基本論点を網羅）",
+            "file": "data/exams/mock_exam_A.json",
+            "kind": "fixed",
+            "version": "1.1.0",
+            "question_count": 40,
+            "difficulty": "standard",
+            "tags": [
+                "基礎",
+                "網羅型"
+            ]
+        },
+        {
+            "exam_id": "mock_B",
+            "title": "模擬試験B",
+            "description": "応用力強化（判定問題多め・ひっかけ論点を強化）",
+            "file": "data/exams/mock_exam_B.json",
+            "kind": "fixed",
+            "version": "1.1.0",
+            "question_count": 40,
+            "difficulty": "standard-hard",
+            "tags": [
+                "応用",
+                "判定強化"
+            ]
+        },
+        {
+            "exam_id": "mock_C",
+            "title": "模擬試験C",
+            "description": "総仕上げ（trap point多数・本番同等以上の難易度）",
+            "file": "data/exams/mock_exam_C.json",
+            "kind": "fixed",
+            "version": "1.1.0",
+            "question_count": 40,
+            "difficulty": "hard",
+            "tags": [
+                "総仕上げ",
+                "ひっかけ"
+            ]
+        }
+    ]
+}

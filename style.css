@@ -1,0 +1,580 @@
+/* ============================================
+   給与検定 模擬試験 — スマホ最適化CSS
+   ============================================ */
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0f1117;
+  --surface: #1a1d27;
+  --surface2: #242836;
+  --border: #333847;
+  --text: #e8eaf0;
+  --text-sub: #9198a8;
+  --primary: #6c8cff;
+  --primary-dim: rgba(108, 140, 255, 0.12);
+  --correct: #34d399;
+  --correct-bg: rgba(52, 211, 153, 0.1);
+  --wrong: #f87171;
+  --wrong-bg: rgba(248, 113, 113, 0.1);
+  --flag: #fbbf24;
+  --radius: 12px;
+  --gap: 16px;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+/* --- Layout --- */
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: var(--gap);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Screens --- */
+.screen {
+  display: none;
+  flex-direction: column;
+  flex: 1;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* --- Exam Select Screen --- */
+.select-header {
+  text-align: center;
+  padding: 24px 0 16px;
+}
+
+.select-header h1 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.select-sub {
+  color: var(--text-sub);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.exam-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exam-card {
+  display: block;
+  width: 100%;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.1s;
+  font-family: inherit;
+  color: var(--text);
+}
+
+.exam-card:hover,
+.exam-card:focus {
+  border-color: var(--primary);
+  background: var(--primary-dim);
+}
+
+.exam-card:active {
+  transform: scale(0.98);
+}
+
+.exam-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.exam-card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.exam-card-diff {
+  font-size: 0.85rem;
+  color: var(--flag);
+}
+
+.exam-card-desc {
+  color: var(--text-sub);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.exam-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--text-sub);
+}
+
+.exam-card-ver {
+  background: var(--primary-dim);
+  color: var(--primary);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.exam-card-tags {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.exam-tag {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--surface2);
+  color: var(--text-sub);
+  border: 1px solid var(--border);
+}
+
+/* --- Progress Bar --- */
+.progress-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 0.82rem;
+  color: var(--text-sub);
+}
+
+.progress-track {
+  flex: 1;
+  height: 4px;
+  background: var(--surface2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+/* --- Question Card --- */
+.question-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-top: 8px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.question-meta {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.badge {
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--primary-dim);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.question-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+/* --- Choices --- */
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choice-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s, background 0.15s;
+  font-family: inherit;
+  width: 100%;
+}
+
+.choice-btn:active {
+  background: var(--primary-dim);
+  border-color: var(--primary);
+}
+
+.choice-num {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--border);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Answered states */
+.choice-btn.selected {
+  border-color: var(--primary);
+  background: var(--primary-dim);
+}
+
+.choice-btn.correct {
+  border-color: var(--correct);
+  background: var(--correct-bg);
+}
+
+.choice-btn.correct .choice-num {
+  background: var(--correct);
+  color: #000;
+}
+
+.choice-btn.wrong {
+  border-color: var(--wrong);
+  background: var(--wrong-bg);
+}
+
+.choice-btn.wrong .choice-num {
+  background: var(--wrong);
+  color: #000;
+}
+
+.choice-btn.disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.choice-btn.correct.disabled {
+  opacity: 1;
+}
+
+.choice-btn.wrong.disabled {
+  opacity: 1;
+}
+
+/* --- Explanation --- */
+.explanation {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: var(--surface2);
+  border-radius: var(--radius);
+  border-left: 3px solid var(--primary);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-sub);
+  white-space: pre-wrap;
+  display: none;
+}
+
+.explanation.show {
+  display: block;
+}
+
+.explanation strong {
+  color: var(--text);
+}
+
+/* --- Bottom Actions --- */
+.bottom-actions {
+  display: flex;
+  gap: 10px;
+  padding: 12px 0;
+  margin-top: auto;
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.1s;
+  font-family: inherit;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  flex: 1;
+}
+
+.btn-ghost {
+  background: var(--surface2);
+  color: var(--text-sub);
+  border: 1px solid var(--border);
+}
+
+.btn-flag {
+  background: transparent;
+  color: var(--text-sub);
+  border: 1px solid var(--border);
+}
+
+.btn-flag.flagged {
+  color: var(--flag);
+  border-color: var(--flag);
+}
+
+.btn-start {
+  background: var(--primary);
+  color: #fff;
+  width: 100%;
+  padding: 16px;
+  font-size: 1.05rem;
+}
+
+/* --- Result Screen --- */
+.result-header {
+  text-align: center;
+  padding: 24px 0 16px;
+}
+
+.result-header h2 {
+  font-size: 1.3rem;
+  margin-bottom: 4px;
+}
+
+.score-ring {
+  width: 140px;
+  height: 140px;
+  margin: 16px auto;
+  position: relative;
+}
+
+.score-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.score-ring circle {
+  fill: none;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+
+.score-ring .bg {
+  stroke: var(--surface2);
+}
+
+.score-ring .fg {
+  stroke: var(--primary);
+  transition: stroke-dashoffset 1s ease;
+}
+
+.score-ring.pass .fg {
+  stroke: var(--correct);
+}
+
+.score-ring.fail .fg {
+  stroke: var(--wrong);
+}
+
+.score-value {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-value .num {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.score-value .label {
+  font-size: 0.75rem;
+  color: var(--text-sub);
+}
+
+.pass-badge {
+  display: inline-block;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 8px 0 16px;
+}
+
+.pass-badge.pass {
+  background: var(--correct-bg);
+  color: var(--correct);
+}
+
+.pass-badge.fail {
+  background: var(--wrong-bg);
+  color: var(--wrong);
+}
+
+/* Stats sections */
+.stats-section {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.stats-section h3 {
+  font-size: 0.85rem;
+  color: var(--text-sub);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 0.9rem;
+}
+
+.stat-row+.stat-row {
+  border-top: 1px solid var(--border);
+}
+
+.stat-bar {
+  width: 80px;
+  height: 6px;
+  background: var(--surface2);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-left: 8px;
+}
+
+.stat-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--primary);
+}
+
+.stat-value {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Flag list */
+.flag-list {
+  list-style: none;
+  font-size: 0.88rem;
+}
+
+.flag-list li {
+  padding: 6px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.flag-list li+li {
+  border-top: 1px solid var(--border);
+}
+
+.flag-icon {
+  color: var(--flag);
+}
+
+/* Result actions */
+.result-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 8px 0 24px;
+}
+
+.result-actions .btn {
+  width: 100%;
+}
+
+/* Scrollable results */
+.result-scroll {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* --- Responsive --- */
+@media (max-width: 380px) {
+  html {
+    font-size: 14px;
+  }
+
+  .question-text {
+    font-size: 0.95rem;
+  }
+}
